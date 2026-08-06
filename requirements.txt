@@ -27,7 +27,7 @@ itsdangerous==0.24
 Jinja2==2.10
 livereload==2.5.2
 Mako==1.0.7
-Markdown==2.6.11
+Markdown==3.8.1
 MarkupSafe==1.0
 marshmallow==2.15.3
 marshmallow-sqlalchemy==0.14.0
